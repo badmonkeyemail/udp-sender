@@ -1,0 +1,5 @@
+{
+  "id": "station-a",
+  "target": "0.0.0.0:10001",
+  "read_buffer_bytes": 4194304
+}
